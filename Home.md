@@ -16,4 +16,4 @@ baseURL : 13.209.4.72
     * [음식정보](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EC%9D%8C%EC%8B%9D%EC%A0%95%EB%B3%B4) /ref/recipeList/recipe GET
 ------
 * hidden
-    * [레시피 받아오기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%9E%AD%ED%82%B9)     /external_api/api_to_db GET
+    * [레시피 받아오기](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-%EB%B0%9B%EC%95%84%EC%98%A4%EA%B8%B0)     /external_api/api_to_db GET
