@@ -8,7 +8,7 @@ baseURL : 13.209.4.72
    * [로그인](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)      /login POST
    * [회원가입](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)      /regisger POST
 ------
-* [냉장고관리](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)     /ref/ GET
+* [냉장고관리](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EB%83%89%EC%9E%A5%EA%B3%A0-%EA%B4%80%EB%A6%AC)     /ref/ GET
     * [재료 추가](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%EB%B3%B4%EA%B8%B0)     /ref/addIn POST
     * [재료 찾기](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94-%EC%97%85%EB%A1%9C%EB%93%9C)   /ref/searchIn POST
     * [재료 삭제](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%ED%88%AC%ED%91%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8)     /ref/deleteIn POST
