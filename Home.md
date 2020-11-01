@@ -12,7 +12,7 @@ baseURL : 13.209.4.72
     * [재료 추가](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EC%9E%AC%EB%A3%8C%EC%B6%94%EA%B0%80)     /ref/addIn POST
     * [재료 찾기](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EC%9E%AC%EB%A3%8C-%EC%B0%BE%EA%B8%B0)   /ref/searchIn POST
     * [재료 삭제](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EC%9E%AC%EB%A3%8C-%EC%82%AD%EC%A0%9C)     /ref/deleteIn POST
-    * [요리가능음식정보](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94%ED%88%AC%ED%91%9C%ED%95%98%EA%B8%B0)      /ref/recipelist GET
+    * [요리가능음식정보](https://github.com/Double-Slash/5th-mini-team8-server/wiki/%EC%9A%94%EB%A6%AC%EA%B0%80%EB%8A%A5%EC%9D%8C%EC%8B%9D%EC%A0%95%EB%B3%B4)      /ref/recipelist GET
     * [음식정보](https://github.com/kcartoonworld/kcartoonserver/wiki/%EB%A7%8C%ED%99%94-%EC%BB%B7-%EC%97%85%EB%A1%9C%EB%93%9C) /ref/recipeList/recipe GET
 ------
 * hidden
